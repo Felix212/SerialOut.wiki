@@ -31,7 +31,7 @@ Convert example
 ```
 byte serialbuffer[];
 message.lightgroup = (serialbuffer[0] >> 4);
-message.eventtype = (msgserialbuffer0] & 15);
+message.eventtype = (serialbuffer[0] & 15);
 ```
 
 The colordata bytes is also splited. 0-1 bits blue, 2-3-4 bits green, 5-6-7 bits red.
